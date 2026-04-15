@@ -1,0 +1,130 @@
+{
+  "heading": "G8_Percentage Increase And Decrease, Percent Of Change",
+  "topics": [
+    {
+      "heading": "Percentage Increase And Decrease, Percent Of Change",
+      "questions": [
+   
+{
+  "questionNo": 1,
+  "question": [
+    "Estimate 10% of 221.<br>",
+    "Replace 10% with the nearest common fraction:<br>",
+    "10% of 221  →  ",
+    { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+    " × 221<br>",
+    "Replace 221 with a number that is compatible with ______ ",
+    " :<br>",
+    { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+    " × ______<br>",
+    "Estimated value: 10% of 221 ≈ ______<br>",
+    "Exact value: 10% of 221 = ______"
+  ],
+  "input": ["", "", "", "", "", "", "", "", ""],
+  "answer": ["1", "10", "10", "1", "10", "220", "22", "22.1"]
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Estimate 67% of 85.<br>",
+    "Replace 67% with the nearest common fraction:<br>",
+    "67% of 85  →  ",
+    { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+    " × 85<br>",
+    "Replace 85 with a number that is compatible with ______:<br>",
+    { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },
+    " × ______<br>",
+    "Estimated value: 67% of 85 ≈ ______<br>",
+    "Exact value: 67% of 85 = ______"
+  ],
+  "input": ["", "", "", "", "", "", "", ""],
+  "answer": ["2", "3", "84", "2", "3", "84", "56", "56.95"]
+},
+
+  {
+    "questionNo": 3,
+    "question": [
+      "Emma saved 61% of her $48 pocket money.<br>",
+      "Estimate how much she saved.<br>",
+      "$______"
+    ],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "About 73% of 37 students attended school today.<br>",
+      "Estimate how many students attended.<br>",
+      "______ students"
+    ],
+    "input": [""],
+    "answer": ["27"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Mia estimated that a movie would last 2 hours, but it actually lasted 2 hours and 30 minutes.<br>",
+      "What is the percent error for her estimate?<br>",
+      "Round your answer to the nearest tenth of a percent."
+    ],
+    "options": ["20%", "25%", "16.7%", "30%"],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Ethan planned a trip and expected it to take 1 hour and 45 minutes, but it actually took 2 hours.<br>",
+      "What is the percent error for his estimate?<br>",
+      "Round your answer to the nearest tenth of a percent."
+    ],
+    "options": ["12.5%", "14.3%", "16.7%", "18.2%"],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A delivery company estimated that a package would weigh 50 kg, but it actually weighed 56 kg.<br>",
+      "What is the percent error for the estimate?<br>",
+      "Round your answer to the nearest hundredth of a percent."
+    ],
+    "options": ["10.714%", "10.71%", "10.72%", "11.00%"],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Ava's neighbour paid her $200 for babysitting.<br>",
+      "Ava was surprised because she had expected to earn 15% less than that.<br>",
+      "How much had Ava expected to earn?"
+    ],
+    "options": ["$150", "$160", "$170", "$180"],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Liam was paid $90 for delivering newspapers.<br>",
+      "He had expected to earn 10% less than that.<br>",
+      "How much had Liam expected to earn?"
+    ],
+    "options": ["$70", "$75", "$80", "$81"],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Mia was paid $160 for helping at a shop.<br>",
+      "She had expected to earn 25% less than that.<br>",
+      "How much had Mia expected to earn?"
+    ],
+    "options": ["$100", "$110", "$120", "$130"],
+    "answer": 2
+  }
+
+]
+
+
+    }
+  ]
+}
